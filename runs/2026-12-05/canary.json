@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "candidate": "18d11cde8a4e",
+  "incumbent": "18d11cde8a4e",
+  "cases": 6,
+  "axes": {
+    "quality": {
+      "cand": 0.5,
+      "inc": 0.6666666666666666
+    },
+    "p95_ms": {
+      "cand": 4541,
+      "inc": 4615
+    },
+    "errors": {
+      "cand": 0,
+      "inc": 0
+    },
+    "tokens": {
+      "cand": 118.33333333333333,
+      "inc": 112.83333333333333
+    }
+  },
+  "verdict": "fail",
+  "failing_axis": "quality"
+}

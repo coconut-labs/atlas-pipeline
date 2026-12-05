@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-05",
+  "candidate": "18d11cde8a4e",
+  "incumbent": "18d11cde8a4e",
+  "gate": "pass",
+  "canary": "fail",
+  "action": "rollback",
+  "reason": "canary failed on quality (candidate 0.5 vs incumbent 0.6666666666666666)"
+}
