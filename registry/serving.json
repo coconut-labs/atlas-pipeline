@@ -656,6 +656,11 @@
       "version": "0867e8775c40",
       "from": "2026-12-21",
       "action": "rollback"
+    },
+    {
+      "version": "0867e8775c40",
+      "from": "2026-12-22",
+      "action": "rollback"
     }
   ]
 }
