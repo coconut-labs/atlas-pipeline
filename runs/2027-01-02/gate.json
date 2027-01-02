@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-02",
+  "version": "b024ae0f4ce5",
+  "cases": 20,
+  "passed": 0,
+  "pass_rate": 0,
+  "p50_ms": 1649.5,
+  "p95_ms": 5294.650000000001,
+  "tokens_per_task": 103.15,
+  "est_cost_usd": 0.00030945,
+  "actual_cost_usd": 0,
+  "verdict": "fail",
+  "failing_axis": "pass_rate"
+}
